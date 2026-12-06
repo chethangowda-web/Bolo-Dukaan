@@ -7,7 +7,6 @@
 **One Voice Command. Five Autonomous Agents. Zero Hallucinated Rupees.**
 
 [![iDev Diwali Hackathon](https://img.shields.io/badge/iDev%20Hackathon-Voice%20%C2%B7%20Listen%20%26%20Act-FF6B00?style=for-the-badge)](https://github.com/Pavan-Gowda-S/bolo-dukan2)
-[![6m50s 3D Submission Video](https://img.shields.io/badge/3D%20Demo%20Video-6m%2050s%20%C2%B7%201080p-E11D48?style=for-the-badge&logo=youtube&logoColor=white)](presentation%20part%20,video/bolo_dukaan_hackathon_7min.mp4)
 [![BAND](https://img.shields.io/badge/BAND-Multi--Agent%20Room-6366F1?style=for-the-badge)](https://www.band.ai/)
 [![Finch](https://img.shields.io/badge/Finch-5%20AgentSkills-0EA5E9?style=for-the-badge)](https://www.finchtech.ai/)
 [![Lyzr](https://img.shields.io/badge/Lyzr-Studio%20v3%20RAG%20%2B%20RAI-10B981?style=for-the-badge)](https://www.lyzr.ai/)
@@ -25,15 +24,13 @@
 
 > **Dedicated Hackathon Edition (`Pavan-Gowda-S/bolo-dukan2`):** Built on top of the production [Bolo Dukaan](https://github.com/Pavan-Gowda-S/bolo-dukan) QR dining OS, this repository wires **all 5 iDev sponsor stacks** (**BAND, Finch, Lyzr, AdaL, Agent37**) into one verifiable **Listen → Guard → Skill → Confirm → Escalate** hospitality mesh where every rupee stays locked in SQLite.
 
-[**Watch the 6m 50s 3D Submission Video**](presentation%20part%20,video/bolo_dukaan_hackathon_7min.mp4) · [**60-Second Judge Verification**](#-60-second-judge-verification-guide) · [**Sponsor Deep-Dive Table**](#-deep-dive-what-each-sponsor-gave--exact-code-proof)
+[**60-Second Judge Verification**](#-60-second-judge-verification-guide) · [**Sponsor Deep-Dive Table**](#-deep-dive-what-each-sponsor-gave--exact-code-proof)
 
 </div>
 
 ---
 
 ## 🎬 Hackathon Submission Video (`6m 50s` · `1080p` 3D Walkthrough + Live Browser Proofs)
-
-> **Video File:** [`presentation part ,video/bolo_dukaan_hackathon_7min.mp4`](presentation%20part%20,video/bolo_dukaan_hackathon_7min.mp4) (`410.26s`, `1920x1080`, `30 fps`, normalized `-14 LUFS`, built with Remotion 3D scenes + live Chromium proof captures on `http://localhost:8006`)
 
 | Timestamp | Chapter | What Judges See |
 |---|---|---|
@@ -777,7 +774,7 @@ The suite covers the money maths (bill splitting, budget baskets, meal-planner c
 
 ## Demo script (6m 50s submission walkthrough)
 
-See the full rendered submission video at [`presentation part ,video/bolo_dukaan_hackathon_7min.mp4`](presentation%20part%20,video/bolo_dukaan_hackathon_7min.mp4):
+What the submission video shows:
 
 | Time | What happens |
 |---|---|
