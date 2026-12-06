@@ -136,7 +136,7 @@ else
   done
   if command -v netfilter-persistent >/dev/null; then netfilter-persistent save >/dev/null 2>&1 || true; fi
   if command -v ufw >/dev/null && ufw status | grep -q active; then ufw allow 80/tcp >/dev/null; ufw allow 443/tcp >/dev/null; fi
-  ok "Ports open on this server (also open them in Oracle's Security List, see DEPLOY.md)"
+  ok "Ports open on this server (also open them in Oracle's Security List, see docs/DEPLOY.md)"
 fi
 
 # ------------------------------------------------------------------ 7. DuckDNS + backups

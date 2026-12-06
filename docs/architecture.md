@@ -158,5 +158,6 @@ static/
   img/photos/   locally stored, credited food and grocery photos
 scripts/        check_sarvam.py, seed_source.py, fetch_photos.py, localize_photos.py
 tests/          pytest suite
+docs/           architecture, prds, rules, design, DEPLOY, SARVAM_FEATURES, tech stack PDF
 run.py          entry point · start.bat / start.ps1, check.bat, ngrok.bat (Windows one-click)
 ```

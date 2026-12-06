@@ -263,7 +263,7 @@ Set up a restaurant in minutes and get a live dashboard plus a QR code for every
 Guests browse, order and pay from their phones by tapping **or just talking** in Kannada, Hindi or English.<br>
 Waiters work from their own phones, the kitchen gets a big-screen display, and the owner sees everything from one screen.
 
-> 🚀 **Go live for free:** double-click **`go-live.bat`** (your PC + a free permanent ngrok address, no card), or put it on an always-on free Oracle Cloud server with one command. Both are explained in [DEPLOY.md](DEPLOY.md).
+> 🚀 **Go live for free:** double-click **`go-live.bat`** (your PC + a free permanent ngrok address, no card), or put it on an always-on free Oracle Cloud server with one command. Both are explained in [DEPLOY.md](docs/DEPLOY.md).
 
 ## Contents
 
@@ -316,7 +316,7 @@ All voice and language features run on **[Sarvam AI](https://www.sarvam.ai)**, b
 | Understanding orders, budgets, owner questions and price lists; translating recipe steps | **Sarvam chat model** (`sarvam-105b`) |
 | Reading a photo or PDF of a menu or price list | **Sarvam Document Intelligence** |
 
-**Ground rules, enforced in code:** the AI never decides money (prices, totals, availability and payment status come from the database), nothing is ordered or saved until a person taps confirm, every AI call has a 15-second timeout with a tap fallback, and spoken alerts use **fixed phrases** so the words are always right. See [SARVAM_FEATURES.md](SARVAM_FEATURES.md).
+**Ground rules, enforced in code:** the AI never decides money (prices, totals, availability and payment status come from the database), nothing is ordered or saved until a person taps confirm, every AI call has a 15-second timeout with a tap fallback, and spoken alerts use **fixed phrases** so the words are always right. See [SARVAM_FEATURES.md](docs/SARVAM_FEATURES.md).
 
 ## Features
 

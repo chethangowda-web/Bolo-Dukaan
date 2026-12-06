@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Daily backup of the Bolo Dukaan database and uploads. Keeps 14 days. Restore: see DEPLOY.md.
+# Daily backup of the Bolo Dukaan database and uploads. Keeps 14 days. Restore: see docs/DEPLOY.md.
 set -euo pipefail
 APP_DIR=/opt/bolo-dukaan
 DEST=/var/backups/bolo-dukaan
